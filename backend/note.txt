@@ -1,0 +1,7 @@
+use a clerk for auth  
+
+USE A STREAM FOR VIDEO CALLING
+
+Inngest → Background jobs & workflows
+
+Sentry → Error monitoring & debugging
